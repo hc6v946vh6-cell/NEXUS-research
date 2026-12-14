@@ -1,0 +1,3 @@
+modello,distanza_orizzontale_m,altezza_min_m,altezza_max_m,altezza_finale_m,velocita_media_orizzontale_m_s,slip_piedi_m,jerk_integrato,max_diff_testa_corpo_gradi,divergenza_massima_con_altro_modello_m,istante_divergenza_massima_s
+3D con inerzia,9.402,0.59,1.05,0.624,1.563,19.917,1552.469,28.416,0.424,5.783
+6 direzioni,9.936,0.652,1.05,0.691,1.652,19.005,1568.237,28.416,0.424,5.783
